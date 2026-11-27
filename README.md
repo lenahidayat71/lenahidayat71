@@ -1,16 +1,38 @@
-## Hi there 👋
+## lenahidayat71 here 👋
 
-<!--
-**lenahidayat71/lenahidayat71** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend and a bit of infra, mostly keeping things boring. Based in Barcelona.
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td valign="top" width="58%">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🛠️ Building micro-SaaS experiments and CLI helpers
+- 📚 Learning in public with small, reproducible repos
+- ⚡ Fun fact: dark mode and mechanical keyboards always
+- ✨ Keeping dependencies lean and builds under 10s
+
+![DUNE](https://img.shields.io/badge/DUNE-8b5cf6?style=for-the-badge) ![DREAM](https://img.shields.io/badge/DREAM-8b5cf6?style=for-the-badge) ![LWT](https://img.shields.io/badge/LWT-8b5cf6?style=for-the-badge) ![OCAML](https://img.shields.io/badge/OCAML-8b5cf6?style=for-the-badge)
+
+</td>
+<td valign="top" width="42%">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lenahidayat71&theme=tokyonight" alt="lenahidayat71 GitHub stats" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lenahidayat71&theme=tokyonight" alt="Contribution graph" />
+
+</td>
+</tr>
+</table>
+
+<img width="420" src="https://streak-stats.demolab.com/?user=lenahidayat71&theme=tokyonight&hide_border=true&background=0D1117&ring=8b5cf6&fire=8b5cf6&currStreakLabel=8b5cf6" alt="lenahidayat71 streak" />
+
+#### Currently
+
+- 🎧 one playlist on repeat during long refactors
+- ☕ dialing in the morning pour-over
+- 🌙 late-night side projects when the logs are quiet
+
+---
+
+![Followers](https://img.shields.io/github/followers/lenahidayat71?style=flat-square&logo=github&label=Followers&color=181717) [![GitHub](https://img.shields.io/badge/GITHUB-%40LENAHIDAYAT71-8b5cf6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lenahidayat71)
+
+<sub>Take what is useful, ignore the rest.</sub>
